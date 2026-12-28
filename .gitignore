@@ -1,0 +1,6 @@
+__pycache__/
+.scratch/
+
+# Your own answers and undo logs
+video_rename_rulings.json
+journals/
